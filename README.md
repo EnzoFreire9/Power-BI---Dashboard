@@ -1,6 +1,6 @@
 # 📊 Dashboard Comercial - Nexus Decor
 
-Este dashboard interativo foi desenvolvido no **Power BI** para fornecer insights estratégicos sobre a performance de vendas, faturamento e lucratividade.
+Este dashboard interativo foi desenvolvido no **Power BI** para fornecer insights estratégicos sobre a performance de vendas, faturamento e lucratividade de uma empresa que trabalha nos Estados Unidos.
 
 ## 🚀 O que este Dashboard analisa:
 * **KPIs Principais:** Faturamento Total, Lucro Líquido, Volume de Vendas e Ticket Médio.
